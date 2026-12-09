@@ -1,0 +1,16 @@
+# Ambiente virtual
+venv/
+.venv/
+env/
+ENV/
+
+# Cache e compilados do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dados/arquivos locais temporários ou sensíveis
+.env
+*.csv
+*.parquet
+*.db
